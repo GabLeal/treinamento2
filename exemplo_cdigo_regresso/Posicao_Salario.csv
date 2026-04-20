@@ -1,0 +1,11 @@
+Posição,Nivel,Salario
+Analista de Negócio,1,4500
+Consultor Junior,2,5000
+Consultor Senior,3,6000
+Gestor,4,8000
+Gestor Local,5,11000
+Gestor Regional,6,15000
+Sócio Minoritário,7,20000
+Sócio Majoritário,8,30000
+CEO,9,50000
+Proprietário,10,100000
