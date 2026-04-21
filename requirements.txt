@@ -6,3 +6,4 @@ matplotlib>=3.7
 seaborn>=0.13
 ipykernel>=6.25
 jupyter>=1.0
+statsmodels>=0.14

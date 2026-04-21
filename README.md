@@ -4,8 +4,11 @@ Material da aula 4: exemplo de regressão linear e polinomial com `scikit-learn`
 
 ## Conteúdo do repositório
 
+- `atividade_treinamento2.ipynb` — **entrega principal**: enunciado estruturado por questões (1–15) do `treinamento2.pdf`, com células para texto e código.
+- `dados_exemplo_aula04_energia.csv` — 21 observações do exemplo da Aula 04 (consumo, horas de ar, usos da secadora), gerado para coincidir com **XᵀX**, **Xᵀy**, **β̂** e **SQR** dos slides; use na Questão 3 em diante.
 - `exemplo_cdigo_regresso/aula4_regressao.ipynb` — notebook com regressão simples e polinomial.
 - `exemplo_cdigo_regresso/Posicao_Salario.csv` — dados da prática.
+- `treinamento2.pdf`, `PCO213_aula_03.pdf`, `PCO213_aula_04.pdf` — enunciado e slides de apoio (abrir localmente).
 - `requirements.txt` — dependências Python para reproduzir o ambiente.
 
 ## Por que não usar o Python do sistema?
